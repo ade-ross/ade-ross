@@ -1,6 +1,6 @@
 # Alessandro De Rossi
 
-Software developer trained at 42 Madrid Fundación Telefónica and previously at 42 Florence. I like both systems programming in C and C++ ([an IRC server](https://github.com/ade-ross/ft_irc), [a shell](https://github.com/ade-ross/minishell), [a raycasting engine](https://github.com/ade-ross/cub3D)) and building web apps end to end, alone and in a team: [Camagru](https://github.com/ade-ross/camagru), a photo-sharing app, and [ft_transcendence](https://github.com/ade-ross/ft_transcendence), a real-time multiplayer game where I built the authentication service (TypeScript).
+Software developer trained at 42 Madrid Fundación Telefónica and previously at 42 Florence. I like both systems programming in C and C++ ([an IRC server](https://github.com/ade-ross/ft_irc), [a shell](https://github.com/ade-ross/minishell), [a raycasting engine](https://github.com/ade-ross/cub3D)) and building web apps end to end, alone and in a team: [Camagru](https://github.com/ade-ross/camagru), a photo-sharing app, and [ft_transcendence](https://github.com/ade-ross/ft_transcendence), a real-time multiplayer game where I built the authentication service in TypeScript.
 
 **CV:** [English (PDF)](https://github.com/ade-ross/ade-ross/blob/main/CV_Alessandro_De_Rossi_EN.pdf) · [Español (PDF)](https://github.com/ade-ross/ade-ross/blob/main/CV_Alessandro_De_Rossi_ES.pdf)
 
