@@ -1,8 +1,6 @@
 # Alessandro De Rossi
 
-Software developer trained at 42: common core completed in Florence, outer core in progress at 42 Madrid. I like systems programming in C and C++ (an IRC server, a shell, a raycasting engine), and I've built the authentication service of a microservice-based multiplayer game in TypeScript.
-
-**Looking for my first position as a software developer in Madrid.** EU citizen.
+Software developer trained at 42 Madrid Fundación Telefónica and previously at 42 Florence. I like both systems programming in C and C++ (an IRC server, a shell, a raycasting engine) and building web apps end to end, alone and in a team: Camagru, a photo-sharing app, and ft_transcendence, a real-time multiplayer game where I built the authentication service (TypeScript).
 
 **CV:** [English (PDF)](https://github.com/ade-ross/ade-ross/blob/main/CV_Alessandro_De_Rossi_EN.pdf) · [Español (PDF)](https://github.com/ade-ross/ade-ross/blob/main/CV_Alessandro_De_Rossi_ES.pdf)
 
