@@ -50,6 +50,8 @@ A photo-sharing web app with no framework: my own router on Node's `http` module
 - **[minishell](https://github.com/ade-ross/minishell)**: a Bash-like shell in C with pipes, redirections, heredocs, quoting, variables, signals and builtins. Pair project.
 - **[42-common-core](https://github.com/ade-ross/42-common-core)**: my other 42 common core projects, one folder each: libft, ft_printf, get_next_line, push_swap, pipex, so_long, philosophers, the C++ modules and Inception (Docker).
 - **[LastSecondsLeft](https://github.com/ade-ross/LastSecondsLeft)**: a tiny Windows tray app in C# that shows a dramatic countdown when the laptop battery is about to die, then hibernates.
+- **[MyBudgetPage](https://github.com/ade-ross/MyBudgetPage)**: a budget page that reads the CSV or Excel statements of any bank and runs entirely in the browser, built with Claude ([demo](https://ade-ross.github.io/MyBudgetPage/)).
+- **[PersonalLanguageTutor](https://github.com/ade-ross/PersonalLanguageTutor)**: how I use an AI as my Spanish teacher, and the vocabulary page built from our lessons ([page](https://ade-ross.github.io/PersonalLanguageTutor/)).
 
 ## Contact
 
